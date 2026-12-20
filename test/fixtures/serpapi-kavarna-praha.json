@@ -1,0 +1,46 @@
+{
+  "search_metadata": { "id": "test-fixture", "status": "Success" },
+  "search_parameters": { "engine": "google", "q": "kavárna praha", "google_domain": "google.cz", "gl": "cz", "hl": "cs" },
+  "ads": [
+    { "position": 1, "block_position": "top", "title": "Placená reklama – káva s rozvozem", "link": "https://reklama.example/kava" }
+  ],
+  "local_results": {
+    "places": [ { "position": 1, "title": "Kavárna na mapě", "address": "Praha 1" } ]
+  },
+  "related_questions": [
+    { "question": "Jaká je nejlepší kavárna v Praze?", "link": "https://otazky.example/kavarna" }
+  ],
+  "organic_results": [
+    {
+      "position": 2,
+      "title": "Kavárny v Praze, které stojí za to",
+      "link": "https://pruvodce.example/kavarny-praha",
+      "displayed_link": "https://pruvodce.example › kavarny-praha",
+      "snippet": "Výběr kaváren v centru, na Vinohradech a v Karlíně."
+    },
+    {
+      "position": 1,
+      "title": "Kavárna \"U Zrnka\", Praha 2",
+      "link": "https://uzrnka.example/",
+      "displayed_link": "uzrnka.example",
+      "snippet": "Výběrová káva, domácí dorty, snídaně – otevřeno denně."
+    },
+    {
+      "position": 3,
+      "title": "Výsledek bez úryvku",
+      "link": "https://bez-uryvku.example/"
+    },
+    {
+      "position": 4,
+      "title": "Rozbitá položka bez odkazu"
+    },
+    "nečekaný řetězec místo objektu",
+    {
+      "position": 5,
+      "title": "Seznam kaváren, mapa\na recenze",
+      "link": "https://mapa.example/kavarny?mesto=praha&razeni=hodnoceni",
+      "displayed_link": "mapa.example › kavarny",
+      "snippet": "Hodnocení 4,8 z 5, otevírací doba, adresy."
+    }
+  ]
+}

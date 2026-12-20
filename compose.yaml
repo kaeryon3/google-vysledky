@@ -1,0 +1,25 @@
+# Local development: `docker compose up`, then open http://localhost:3000
+# Source folders are mounted and the server restarts on every change.
+services:
+  app:
+    build: .
+    command: ["node", "--watch", "src/index.ts"]
+    ports:
+      - "3000:3000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      NODE_ENV: development
+    volumes:
+      - ./src:/app/src
+      - ./public:/app/public
+
+  # `docker compose run --rm test` runs the unit tests in the same Node version.
+  test:
+    image: node:24-alpine
+    working_dir: /app
+    command: ["node", "--test", "test/**/*.test.ts"]
+    volumes:
+      - ./:/app
+    profiles: ["test"]

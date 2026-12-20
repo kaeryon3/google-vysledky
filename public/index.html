@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Výsledky Google – export</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Výsledky Google</h1>
+    <p class="hint">Zadejte klíčové slovo. Dostanete přirozené výsledky z 1. strany google.cz a můžete si je stáhnout jako JSON nebo CSV.</p>
+
+    <form id="search-form">
+      <input id="q" name="q" type="search" placeholder="např. kavárna Praha" maxlength="200" required autofocus aria-label="Klíčové slovo">
+      <button type="submit">Hledat</button>
+    </form>
+
+    <p id="status" role="status"></p>
+
+    <section id="output" hidden>
+      <div class="downloads">
+        <a id="download-json" class="button" href="#">Stáhnout JSON</a>
+        <a id="download-csv" class="button" href="#">Stáhnout CSV</a>
+      </div>
+      <ol id="results"></ol>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
