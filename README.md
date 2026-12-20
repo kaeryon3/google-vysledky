@@ -4,6 +4,8 @@ Webová stránka s jedním inputem. Zadáte klíčové slovo a dostanete **přir
 
 Praktický test pro INIZIO, Artem Yurkiv.
 
+**Online:** https://google-vysledky-7viy.onrender.com (bezplatný hosting se po nečinnosti uspává, první načtení může trvat až minutu).
+
 ## Jak to funguje
 
 ```
