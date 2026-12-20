@@ -36,7 +36,6 @@ form.addEventListener('submit', async (event) => {
   }
 });
 
-// textContent only: titles and snippets come from the web and must not be parsed as HTML.
 function render(data) {
   list.replaceChildren(
     ...data.results.map((result) => {

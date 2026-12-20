@@ -2,11 +2,9 @@ import { createServer } from 'node:http';
 import { createApp } from './server.ts';
 import { createSerpApiSearch } from './serpapi.ts';
 
-// A local .env is optional; on a hosting platform the variables are set in its dashboard.
 try {
   process.loadEnvFile();
 } catch {
-  // no .env file
 }
 
 const apiKey = process.env.SERPAPI_KEY?.trim();

@@ -1,4 +1,3 @@
-/** One organic (non-paid) result from the first page of Google. */
 export interface SearchResult {
   position: number;
   title: string;
@@ -6,8 +5,6 @@ export interface SearchResult {
   displayedUrl: string;
   snippet: string;
 }
-
-/** What the app returns and what the user can download. */
 export interface SearchResponse {
   query: string;
   searchedAt: string;

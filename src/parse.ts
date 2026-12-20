@@ -1,10 +1,5 @@
 import type { SearchResult } from './types.ts';
 
-/**
- * Picks the organic results out of a raw SerpAPI response.
- * Ads, "People also ask", maps etc. live in other keys, so they are ignored.
- * Entries without a title or a link are skipped instead of breaking the export.
- */
 export function parseOrganicResults(raw: unknown): SearchResult[] {
   if (!isObject(raw) || !Array.isArray(raw.organic_results)) return [];
 

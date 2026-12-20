@@ -16,7 +16,6 @@ const fakeSearch: SearchFn = async (query) => {
   };
 };
 
-/** Starts the real HTTP handler on a random port with a fake search. */
 async function start(search: SearchFn | null) {
   const server = createServer(createApp({ search, now: () => new Date('2026-12-20T12:00:00Z') }));
   await new Promise<void>((resolve) => server.listen(0, resolve));
@@ -52,7 +51,6 @@ describe('HTTP server', () => {
     assert.equal(res.status, 200);
     assert.match(res.headers.get('content-type') ?? '', /text\/csv/);
     assert.equal(res.headers.get('content-disposition'), 'attachment; filename="google-kava-2026-12-20.csv"');
-    // res.text() would silently drop the BOM, so check the raw bytes.
     const bytes = Buffer.from(await res.arrayBuffer());
     assert.deepEqual([...bytes.subarray(0, 3)], [0xef, 0xbb, 0xbf], 'CSV musí začínat UTF-8 BOM');
     assert.match(bytes.subarray(3).toString('utf8'), /^position,title,url,displayedUrl,snippet\r\n1,Titulek,/);

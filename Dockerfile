@@ -3,7 +3,6 @@ FROM node:24-alpine
 WORKDIR /app
 ENV NODE_ENV=production PORT=3000
 
-# The app has no runtime dependencies: Node 24 runs TypeScript directly (type stripping).
 COPY package.json ./
 COPY src ./src
 COPY public ./public

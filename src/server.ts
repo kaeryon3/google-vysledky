@@ -7,7 +7,6 @@ import type { SearchFn } from './types.ts';
 
 const PUBLIC_DIR = new URL('../public/', import.meta.url);
 
-/** Only these files are served, so no path from the URL ever reaches the file system. */
 const STATIC_FILES: Record<string, { file: string; type: string }> = {
   '/': { file: 'index.html', type: 'text/html; charset=utf-8' },
   '/app.js': { file: 'app.js', type: 'text/javascript; charset=utf-8' },
@@ -15,7 +14,6 @@ const STATIC_FILES: Record<string, { file: string; type: string }> = {
 };
 
 export interface AppDeps {
-  /** null when the server has no API key configured. */
   search: SearchFn | null;
   now?: () => Date;
 }

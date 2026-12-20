@@ -5,7 +5,6 @@ import { createSerpApiSearch, SearchError } from '../src/serpapi.ts';
 
 const fixtureText = readFileSync(new URL('./fixtures/serpapi-kavarna-praha.json', import.meta.url), 'utf8');
 
-/** Fake fetch: records the requested URLs and answers with a prepared body. */
 function fakeFetch(body: string, status = 200) {
   const calls: URL[] = [];
   const fn = (async (input: string | URL | Request) => {
